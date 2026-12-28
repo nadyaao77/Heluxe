@@ -51,6 +51,9 @@ public class Treatment {
     public Integer getDuration() {
         return duration;
     }
+    public void setId(Long id) {
+        this.id = id;
+    }
 
     public void setName(String name) {
         this.name = name;
