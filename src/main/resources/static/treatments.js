@@ -6,8 +6,7 @@ async function loadTreatments() {
     const message = document.getElementById("message");
 
     try {
-        //const response = await fetch("/api/treatments");
-        const response = await fetch("/api/treatments-fejl");
+        const response = await fetch("/api/treatments");
 
         if (!response.ok) {
             throw new Error("Kunne ikke hente behandlingerne");
@@ -38,12 +37,16 @@ async function loadTreatments() {
             duration.textContent =
                 `Varighed: ${treatment.duration} minutter`;
 
+            const detailsLink = document.createElement("a");
+            detailsLink.textContent = "Læs mere";
+            detailsLink.href = `/behandlinger/${treatment.id}`;
+
             card.appendChild(name);
             card.appendChild(description);
             card.appendChild(price);
             card.appendChild(duration);
-
             treatmentList.appendChild(card);
+            card.appendChild(detailsLink);
         });
 
     } catch (error) {

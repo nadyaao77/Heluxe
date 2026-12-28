@@ -1,24 +1,27 @@
 
-INSERT INTO treatments (name, description, price, duration)
+INSERT INTO treatments (name, description, detailed_description, price, duration)
 VALUES (
            'Ansigtsbehandling',
            'En afslappende ansigtsbehandling, der renser og plejer huden.',
+           'Behandlingen starter med en grundig afrensning af huden. Herefter får huden en plejende behandling med produkter, der passer til hudtypen. Behandlingen afsluttes med fugtpleje.',
            599.00,
            60
        );
 
-INSERT INTO treatments (name, description, price, duration)
+INSERT INTO treatments (name, description, detailed_description, price, duration)
 VALUES (
            'Afslappende massage',
            'En behagelig massage, der løsner spændinger i kroppen.',
-           499.00,
-           45
+           'En afslappende massage, hvor kroppen arbejdes igennem med rolige bevægelser. Behandlingen hjælper med at løsne muskelspændinger og skabe velvære.',
+           499,
+            45
        );
 
-INSERT INTO treatments (name, description, price, duration)
+INSERT INTO treatments (name, description, detailed_description, price, duration)
 VALUES (
            'Manicure',
            'Pleje af negle og hænder.',
+           'Behandlingen omfatter pleje af hænder og negle, formning af neglene samt behandling af neglebånd. Hænderne afsluttes med plejende creme.',
            349.00,
            30
        );

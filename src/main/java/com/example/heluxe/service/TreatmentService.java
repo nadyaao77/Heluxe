@@ -18,9 +18,8 @@ public class TreatmentService {
     }
 
     public List<Treatment> getAllTreatments() {
-        return List.of();
+        return treatmentRepository.findAll();
     }
-
 
     public Optional<Treatment> getTreatmentById(Long id) {
         return treatmentRepository.findById(id);

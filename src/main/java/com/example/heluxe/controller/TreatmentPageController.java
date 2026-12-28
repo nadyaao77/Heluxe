@@ -11,5 +11,9 @@ public class TreatmentPageController {
     public String showTreatments() {
         return "treatments";
     }
+    @GetMapping("/behandlinger/{id}")
+    public String showTreatmentDetails() {
+        return "treatment-details";
+    }
 }
 
