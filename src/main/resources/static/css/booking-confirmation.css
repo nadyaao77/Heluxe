@@ -1,0 +1,113 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f0e9;
+    font-family: Arial, sans-serif;
+    color: #40382e;
+}
+
+.confirmation-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.logo {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    letter-spacing: 8px;
+    margin-bottom: 30px;
+}
+
+.confirmation-card {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background-color: #e7efe5;
+    color: #54734f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    font-weight: 500;
+}
+
+.subtitle {
+    text-align: center;
+    color: #82776a;
+    line-height: 1.6;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e5ded4;
+    margin: 25px 0;
+}
+
+.booking-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+.booking-row > span:first-child {
+    color: #82776a;
+}
+
+.booking-row > :last-child {
+    text-align: right;
+}
+
+.total-price {
+    font-size: 20px;
+}
+
+.home-button {
+    display: block;
+    text-align: center;
+    background-color: #897660;
+    color: white;
+    padding: 17px;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.home-button:hover {
+    background-color: #6f5e4d;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 500px) {
+    .confirmation-card {
+        padding: 20px;
+    }
+
+    .booking-row {
+        font-size: 14px;
+    }
+}

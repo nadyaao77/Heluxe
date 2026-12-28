@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bookingbekræftelse | Héluxe</title>
+
+    <link rel="stylesheet" href="./css/booking-confirmation.css">
+    <script src="./js/booking-confirmation.js" defer></script>
+</head>
+
+<body>
+
+<main class="confirmation-container">
+
+    <h1 class="logo">HÉLUXE</h1>
+
+    <section id="error-message" class="confirmation-card">
+        <h2>Ingen bookingbekræftelse fundet</h2>
+
+        <p>Gennemfør venligst en booking først.</p>
+
+        <a href="/" class="home-button">
+            Tilbage til forsiden
+        </a>
+    </section>
+
+    <section id="confirmation-card"
+             class="confirmation-card" hidden>
+
+        <div class="success-icon">✓</div>
+
+        <h2>Din booking er bekræftet</h2>
+
+        <p class="subtitle">
+            Tak for din booking.
+            Vi glæder os til at se dig hos Héluxe.
+        </p>
+
+        <hr>
+
+        <div class="booking-row">
+            <span>Bookingnummer</span>
+            <strong id="booking-id"></strong>
+        </div>
+
+        <div class="booking-row">
+            <span>Navn</span>
+            <span id="customer-name"></span>
+        </div>
+
+        <div class="booking-row">
+            <span>Behandling</span>
+            <span id="treatment-name"></span>
+        </div>
+
+        <div class="booking-row">
+            <span>Dato</span>
+            <span id="booking-date"></span>
+        </div>
+
+        <div class="booking-row">
+            <span>Tidspunkt</span>
+            <span id="booking-time"></span>
+        </div>
+
+        <div class="booking-row">
+            <span>Varighed</span>
+            <span id="booking-duration"></span>
+        </div>
+
+        <hr>
+
+        <div class="booking-row total-price">
+            <strong>Samlet pris</strong>
+            <strong id="booking-price"></strong>
+        </div>
+
+        <a href="/" class="home-button">
+            Tilbage til forsiden
+        </a>
+
+    </section>
+
+</main>
+
+</body>
+</html>
